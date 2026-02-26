@@ -35,7 +35,7 @@ Proxy:    (none – direct connection)
 [DEBUG] SUCCESS in 6.49s (attempt 1)! Solution='FGYB' Token: v1(28171d57,...)
 
 ============================================================
-[DEBUG] Token: v1(28171d57,1b9f56ea,MTPublic-I0V7iwug2,...)
+[DEBUG] Token: v1(28171d57,1b9f56ea,MTPublic-KzqLY1cKH,...)
 ```
 
 ---
